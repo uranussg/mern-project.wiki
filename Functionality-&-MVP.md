@@ -2,7 +2,7 @@
 
 * User authorization: 
    * sign up and log in
-   * each user can only be active in one game room 
+   * each user can only join one game room at one time
 * Live chat functionality 
 * Lobby
    * Upon login, players will be directed to the lobby page where they can create a game room or enter a link to join a specific game room. 
