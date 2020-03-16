@@ -8,3 +8,4 @@
 
 Bonus MVP:
 * Avalon game/ secret Hitler
+* Mobile version
