@@ -1,1 +1,1 @@
-Welcome to the mern-project wiki!
+Welcome to the GameRoom wiki!
