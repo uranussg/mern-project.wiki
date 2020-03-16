@@ -1,9 +1,9 @@
 ## Technologies & Technical Challenges
 
-#### Backend: Node, Express, MongoDB
+### Backend: Node, Express, MongoDB
 
-#### Frontend: React/Node.js 
+### Frontend: React/Node.js 
 
 ### Livechat
 
-## UI/UX
+### UI/UX
