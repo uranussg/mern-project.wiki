@@ -7,5 +7,7 @@ The backend will be responsible for keeping track of and storing game rooms, use
 ### Frontend: React/Node.js 
 
 ### Livechat
+The application will use websockets to implement livechat. Challenges include figuring out how to incorporate websockets with the mongo db backend.
 
 ### UI/UX
+The user interface will need to fit all data pertaining to the room a user belongs to including their role, the admin, what state the game is in, and a list of other users in the room along with their messages. The challenge will be to find ways to fit all this information on the page and still have it be easily readable and intuitive for the user viewing the page.
