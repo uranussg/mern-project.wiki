@@ -6,7 +6,7 @@
 * Live chat functionality 
 * Lobby
    * Upon login, players will be directed to the lobby page where they can create a game room or enter a link to join a specific game room. 
-* Game room:
+* Game room
    * the game room is based on a live chat window
    * A player can create game rooms that other players can join via a link
    * New players cannot join a game room after the game starts 
